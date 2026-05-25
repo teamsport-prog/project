@@ -1,0 +1,47 @@
+[
+  {
+    "planet": "Mercury",
+    "distanceFromSun": 57.9,
+    "image": "https://anurella.github.io/images/planets/mercury.webp"
+  },
+  {
+    "planet": "Venus",
+    "distanceFromSun": 108.2,
+    "image": "https://anurella.github.io/images/venus.webp"
+  },
+  {
+    "planet": "Earth",
+    "distanceFromSun": 149.6,
+    "image": "https://anurella.github.io/images/planets/earth.jpg"
+  },
+  {
+    "planet": "Mars",
+    "distanceFromSun": 227.9,
+    "image": "https://anurella.github.io/images/planets/mars.webp"
+  },
+  {
+    "planet": "Jupiter",
+    "distanceFromSun": 778.6,
+    "image": "https://anurella.github.io/images/planets/jupiter.webp"
+  },
+  {
+    "planet": "Saturn",
+    "distanceFromSun": 1433.5,
+    "image": "https://anurella.github.io/images/planets/saturn.webp"
+  },
+  {
+    "planet": "Uranus",
+    "distanceFromSun": 2872.5,
+    "image": "https://anurella.github.io/images/planets/uranus.webp"
+  },
+  {
+    "planet": "Neptune",
+    "distanceFromSun": 4495.1,
+    "image": "https://anurella.github.io/images/planets/neptune.webp"
+  },
+  {
+    "planet": "Pluto",
+    "distanceFromSun": 5906.4,
+    "image": "https://anurella.github.io/images/planets/pluto.webp"
+  }
+]

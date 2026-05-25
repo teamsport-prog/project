@@ -1,0 +1,69 @@
+# Solar System Data Explorer 🌌
+
+Welcome to the **Solar System Data Explorer**! This project is a responsive, interactive landing page built with React and custom Vanilla CSS. It connects to a planetary database to fetch and showcase astronomical details about the planets in our solar system, their distances from the Sun, and real-world scale ratios.
+
+This application is created as the final Capstone Project for the **TS Academy Web Development course**.
+
+---
+
+## 👥 Crew Members & Contributions
+
+We collaborated together as **Cosmic Explorers** (Group 2):
+
+| Member Name | GitHub Profile | Component Contributions / Roles |
+| :--- | :--- | :--- |
+| **Alex** | [@alex-cosmic](https://github.com/alex-cosmic) | Team Lead, `Hero.jsx`, Globe Animation, `Footer.jsx` |
+| **Jordan** | [@jordan-orbit](https://github.com/jordan-orbit) | `Header.jsx`, Mobile Menu, Responsive Navigation |
+| **Taylor** | [@taylor-telemetry](https://github.com/taylor-telemetry) | `PlanetGrid.jsx`, `PlanetTable.jsx`, Fetch API |
+| **Morgan** | [@morgan-nebula](https://github.com/morgan-nebula) | `ContactForm.jsx`, Validation Logic, Success Modal |
+
+*Collaborative/Group Work:* Setting up the core CSS layout, fixing browser layouts, writing documentation, and preparing build assets.
+
+---
+
+## 🛠️ Components Organization
+
+To keep our codebase easy to scale, we organized every UI block as a separate React component:
+- **`Header.jsx`**: Slick navbar with logo, scroll offsets, and responsive hamburger menu.
+- **`Hero.jsx`**: Futuristic badge, big headline, scroll-down CTA buttons, and a rotating orbital globe in CSS.
+- **`SpaceVideo.jsx`**: Autoplay, looped, muted space video player showcasing cinematic nebula trails.
+- **`PlanetGrid.jsx`**: Loads the planet list using the browser's Fetch API, filters items with a real-time search bar, and displays detailed records in `<figure>` cards.
+- **`PlanetTable.jsx`**: Multi-column sorting table compiling astronomical distances in AU and miles.
+- **`ContactForm.jsx`**: Client-side validation terminal which submits email inquiries via POST request to `https://httpbin.org/post`.
+- **`Footer.jsx`**: About section with student profiles, links to TS Academy, and a link to the group repository.
+
+---
+
+## 🚀 How to Run the Project Locally
+
+Follow these quick steps to get our project running on your computer:
+
+### 1. Requirements
+Make sure you have [Node.js](https://nodejs.org/) installed (we recommend version 18 or newer).
+
+### 2. Install Packages
+Inside the project folder, open your command prompt/terminal and run:
+```bash
+npm install --legacy-peer-deps
+```
+*(We use the `--legacy-peer-deps` flag to ensure npm correctly resolves peer dependencies between Vite and plugin-react)*
+
+### 3. Start Local Server
+Run the local dev compiler:
+```bash
+npm run dev
+```
+
+### 4. Open in Browser
+Ctrl+Click the link printed in your terminal (usually `http://localhost:5173`) to view the application!
+
+---
+
+## 🌐 Live Deployment Link
+
+The project will be deployed and accessible publicly on:
+- **Vercel Deployment**: [Pending User Deployment]
+
+---
+
+*Thank you to [TS Academy](https://tsacademyonline.com/) for a wonderful course program!*
